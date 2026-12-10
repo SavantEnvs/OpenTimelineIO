@@ -1,0 +1,9 @@
+project: savantenvs/OpenTimelineIO
+target: edit-algo
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/edit-algo/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_edit_algo
+    libfuzzer: true
+    timeout: 10
